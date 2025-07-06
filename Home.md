@@ -1,7 +1,7 @@
 # 🏠 CapMeToo Wiki - Home
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SimeonTsvetanov/Cap-Me-Too/main/public/icon-192x192.png" alt="CapMeToo Logo" width="120" height="120">
+  <img src="https://github.com/SimeonTsvetanov/Cap-Me-Too/blob/gh-pages/apple-touch-icon.png" alt="CapMeToo Logo" width="120" height="120">
   
   # Welcome to CapMeToo Wiki! ✨
   
